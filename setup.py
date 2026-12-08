@@ -13,7 +13,6 @@ setup(
         ('share/' + package_name + '/launch', ['launch/frontier_explorer.launch.py']),
         ('share/' + package_name + '/config', ['config/params.yaml', 'config/seggy_sim.yaml']),
     ],
-    package_data={'': ['py.typed']},
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Sergei Grichine',
