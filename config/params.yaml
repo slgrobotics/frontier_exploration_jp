@@ -1,0 +1,31 @@
+# Robot-neutral settings for the Python explorer.
+"/**/frontier_explorer":
+  ros__parameters:
+    autostart: true
+    dry_run: true
+    map_topic: map
+    costmap_topic: global_costmap/costmap
+    global_frame: map
+    robot_base_frame: base_link
+    loop_hz: 0.33
+    min_cluster_size: 6
+    min_goal_distance_m: 0.6
+    goal_timeout_sec: 120.0
+    recent_goal_memory: 6
+    failures_before_blacklist: 2
+    goal_key_resolution_m: 0.2
+    no_path_recovery_cycles: 6
+    costmap_clear_cooldown_sec: 30.0
+    min_clearance_m: 0.4
+    clearance_score_weight: 4.0
+    cluster_score_cap: 30.0
+    distance_score_weight: 2.5
+    max_path_detour_ratio: 3.0
+    blacklist_radius_m: 0.8
+    min_unknown_pocket_cells: 25
+    path_clearance_check: true
+    path_clearance_max_cost: 90
+    path_clearance_sample_step_m: 0.1
+    path_clearance_skip_start_m: 0.35
+    goal_cost_check: true
+    goal_max_cost: 90

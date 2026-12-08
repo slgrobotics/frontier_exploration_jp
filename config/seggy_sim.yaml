@@ -1,0 +1,6 @@
+# Seggy in Gazebo. Unlisted parameters use the node defaults.
+"/**/frontier_explorer":
+  ros__parameters:
+    robot_base_frame: base_footprint
+    dry_run: false
+    min_goal_distance_m: 0.8
